@@ -1,0 +1,6 @@
+streamlit>=1.36
+nltk>=3.8
+pypdf>=4.0
+# only needed for scanned PDFs (OCR); also install poppler + tesseract on your system
+pdf2image
+pytesseract
